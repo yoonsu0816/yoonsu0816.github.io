@@ -3,12 +3,13 @@ main:
   - title: "IntentFlow: Investigating Fluid Dynamics of Intent Communication in Generative AI"
     authors: <strong>Yoonsu Kim</strong>, Kihoon Son, Seoyoung Kim, Brandon Chin, Juho Kim
     conference_short: DIS
-    conference: Appear to DIS 2026
+    conference: <strong>DIS 2026</strong>
+    acmdl: https://doi.org/10.1145/3800645.3812999
     pdf: https://arxiv.org/pdf/2507.22134.pdf
+    page: https://intentflow.kixlab.org/
     arxiv: https://arxiv.org/abs/2507.22134
     video: https://youtu.be/nUnbghA9P2Y
     code:
-    page: 
     # notes: Oral Presentation
     image: assets/img/intentflow-teaser.png
   
