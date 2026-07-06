@@ -1,5 +1,17 @@
 main:
 
+  - title: "Contexty: Capturing and Organizing In-situ Thoughts for Context-Aware AI Support"
+    authors: <strong>Yoonsu Kim</strong>, Chanbin Park, Kihoon Son, Saelyne Yang, Juho Kim
+    conference_short: UIST
+    conference: Appearing in <strong>UIST 2026</strong>
+    pdf: 
+    arxiv: https://arxiv.org/abs/2604.11067
+    video: 
+    code:
+    page: 
+    # notes: Oral Presentation
+    image: assets/img/contexty-teaser.png
+
   - title: "IntentFlow: Investigating Fluid Dynamics of Intent Communication in Generative AI"
     authors: <strong>Yoonsu Kim</strong>, Kihoon Son, Seoyoung Kim, Brandon Chin, Juho Kim
     conference_short: DIS
