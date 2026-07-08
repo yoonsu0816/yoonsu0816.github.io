@@ -1,6 +1,8 @@
 .pub-row {
-  display: flex; 
-  align-items: center;}
+  display: flex;
+  align-items: flex-start;
+  min-height: 8rem;
+}
 
 .social-icons a{
   display:inline-block;

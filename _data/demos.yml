@@ -1,11 +1,32 @@
 main:
 
+  - title: "NEMO: Benchmarking Natural-Language Explanations of Vision Model Errors"
+    authors: Hyeon-Woo Nam, <strong>Yoonsu Kim</strong>, Kihoon Son, Juho Kim, Tae-Hyun Oh
+    conference_short: ICML
+    conference: <strong>ICML 2026 Workshop on AI4GOOD</strong>
+    arxiv: 
+    acmdl: 
+    pdf: assets/files/icml_nemo.pdf
+    code:
+    image: assets/img/icml_nemo-teaser.png
+
+  - title: "STEPwise: Diagnosing Students’ Math Problem-Solving Skills via LLM-Generated Stepwise Sub-Questions"
+    authors: <strong>Yoonsu Kim</strong>, Hayeon Doh, Eunhye Kim, Jinho Son, Juho Kim
+    conference_short: AIED
+    conference: <strong>AIED 2026 Interactive Events Track</strong>
+    arxiv: 
+    acmdl: 
+    pdf: assets/files/AIED_stepwise.pdf
+    video: https://youtu.be/cyquqLOIEoo
+    code:
+    image: assets/img/aied_stepwise.png
+
   - title: "Applying the Gricean Maxims to a Human-LLM Interaction Cycle: Design Insights from a Participatory Approach"
     authors: <strong>Yoonsu Kim</strong>, Brandon Chin, Kihoon Son, Seoyoung Kim, Juho Kim
     conference_short: CHI
     conference: <strong>CHI 25 LBW</strong>
     arxiv: https://arxiv.org/abs/2503.00858
-    acmdl: 
+    acmdl: https://dl.acm.org/doi/full/10.1145/3706599.3719759
     pdf: 
     code:
     image: assets/img/chi25-lbw-teaser.png

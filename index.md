@@ -28,6 +28,10 @@ Through my work, I aim to contribute to helping people better utilize new techno
 - **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
 - **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019. -->
 
+{% include_relative _includes/news.md %}
+
+---
+
 ## Publications
 {% include_relative _includes/preprints.md %}
 {% include_relative _includes/publications.md %}
