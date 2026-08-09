@@ -7,11 +7,13 @@ layout: homepage
 Hello👋!  My name is Yoonsu Kim, and I am a Ph.D. student of [School of Computing](http://cs.kaist.ac.kr/) at [KAIST](https://www.kaist.ac.kr/en/).  
 I am working with [Prof. Juho Kim](https://juhokim.com/) at [KIXLAB (KAIST Interaction Lab)](https://www.kixlab.org/), and I graduated from [KAIST AI](https://gsai.kaist.ac.kr/) with a Master's Degree.
 
-My research interests include around **Human-Computer Interaction**, **Human-Centered AI**, and **Human-AI collaboration**.
+My research is in **Human-AI Interaction (HAI)**.
+I am particularly interested in **👀 understanding the difficulties users face when interacting with AI**, and **🤖 designing human-centered AI systems that amplify people's abilities**.
 
-I am particularly interested in **👀 understanding the difficulties users face when interacting with AI systems**, **🤖 designing AI systems that enhance human capabilities from a Human-Centered perspective**, and **🧑‍💻 enabling people to effectively use and collaborate with AI to amplify their abilities**.  
+I have been focused on **designing cognitive collaboration with AI**, along three aspects: **🎯 intent alignment**, **🧩 context sharing**, and **🤝 deliberate delegation** for ensuring human agency.
 
-Recently, I have been particularly interested in developing user-centered interactions that support **intent alignment in generative AI systems**, such as large language models (LLMs). 
+I am also interested in **🎓 AI for education and learning at scale**, such as diagnosing students' problem-solving and cognitive skills with LLMs, and in **🔍 making AI behavior legible to people**, such as explaining why vision models fail in natural language.
+
 Through my work, I aim to contribute to helping people better utilize new technology 🌏❤️.
 
 ---
