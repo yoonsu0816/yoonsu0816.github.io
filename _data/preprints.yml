@@ -1,17 +1,5 @@
 main:
 
-  - title: "Hypothesize and Verify: Natural-Language Explanations of Vision Model Errors"
-    authors: Hyeon-Woo Nam, <strong>Yoonsu Kim</strong>, Kihoon Son, Juho Kim, Tae-Hyun Oh
-    conference_short: 
-    conference: Under Review
-    pdf: 
-    arxiv: 
-    video: 
-    code:
-    page: 
-    # notes: Oral Presentation
-    image: assets/img/nemo-teaser.png
-
   - title: "Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work"
     authors: <strong>Yoonsu Kim</strong>, Hyoungwook Jin, Hayeon Doh, Eunhye Kim, Dongyun Jung, Seungju Kim, Kiyoon Choi, Jinho Son, Juho Kim
     conference_short: 

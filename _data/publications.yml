@@ -1,9 +1,21 @@
 main:
 
+  - title: "Hypothesize and Verify: Natural-Language Explanations of Vision Model Errors"
+    authors: Hyeon-Woo Nam, <strong>Yoonsu Kim</strong>, Kihoon Son, Juho Kim, Tae-Hyun Oh
+    conference_short: TMLR
+    conference: Accepted to <strong>TMLR</strong>
+    pdf: 
+    arxiv: 
+    video: 
+    code:
+    page: 
+    # notes: Oral Presentation
+    image: assets/img/nemo-teaser.png
+
   - title: "Contexty: Capturing and Organizing In-situ Thoughts for Context-Aware AI Support"
     authors: <strong>Yoonsu Kim</strong>, Chanbin Park, Kihoon Son, Saelyne Yang, Juho Kim
     conference_short: UIST
-    conference: Appearing in <strong>UIST 2026</strong>
+    conference: Accepted to <strong>UIST 2026</strong>
     pdf: 
     arxiv: https://arxiv.org/abs/2604.11067
     video: 

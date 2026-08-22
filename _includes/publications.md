@@ -2,7 +2,7 @@
 
 <div class="publications">
 <ol class="bibliography">
-<h3>Conference papers</h3>
+<h3>Conferences and Journal Papers</h3>
 
 {% for link in site.data.publications.main %}
 

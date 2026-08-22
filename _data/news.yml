@@ -1,9 +1,12 @@
 main:
+  - date: "Aug. 2026"
+    content: "🎉 Our paper <a>Hypothesize and Verify: Natural-Language Explanations of Vision Model Errors</a> has been accepted to <strong>TMLR</strong>!"
+
   - date: "Jul. 2026"
     content: "🇰🇷 Attending <strong>ICML 2026</strong> in Seoul! Feel free to say hi if you're around 👋"
 
   - date: "Jun. 2026"
-    content: "🎉 Our paper <a href=\"https://arxiv.org/abs/2604.11067\" target=\"_blank\">Contexty</a> has been conditionally accepted to <strong>UIST 2026</strong>!"
+    content: "🎉 Our paper <a href=\"https://arxiv.org/abs/2604.11067\" target=\"_blank\">Contexty: Capturing and Organizing In-situ Thoughts for Context-Aware AI Support</a> has been accepted to <strong>UIST 2026</strong>!"
 
   - date: "Jun. 2026"
     content: "🌟 Attending <strong>FoL 2026</strong> in Seoul as an Organizing Committee member! Come say hi if you're there 👋"
