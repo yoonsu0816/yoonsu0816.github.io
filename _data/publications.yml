@@ -18,9 +18,9 @@ main:
     conference: Accepted to <strong>UIST 2026</strong>
     pdf: 
     arxiv: https://arxiv.org/abs/2604.11067
-    video: 
+    video: https://youtu.be/kCr6p0xBWFc
     code:
-    page: 
+    page: https://contexty.kixlab.org/
     # notes: Oral Presentation
     image: assets/img/contexty-teaser.png
 
