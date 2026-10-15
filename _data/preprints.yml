@@ -1,5 +1,44 @@
 main:
 
+  - title: "What Did the AI Take On? Characterizing Cognitive Delegation in LLM Reasoning"
+    authors: <strong>Yoonsu Kim</strong>, Sean Kim, Kihoon Son, Saelyne Yang, Juho Kim
+    conference_short:
+    conference: Under Review
+    pdf: https://arxiv.org/pdf/2610.06328
+    arxiv: https://arxiv.org/abs/2610.06328
+    code:
+    page:
+    image: assets/img/cognitive-delegation-teaser.png
+    image_alt: "Reasoning annotation interface and the distribution of user- and AI-initiated reasoning steps."
+    summary: "What work do people intend to delegate—and what does the AI take on by itself?"
+    # notes: Oral Presentation
+
+  - title: "STEPwise: Supporting Teachers in Diagnosing Students' Mathematical Problem-Solving Skills through LLM-Generated Questions and Rubrics"
+    authors: <strong>Yoonsu Kim</strong>, Hayeon Doh, Eunhye Kim, Jinho Son, Juho Kim
+    conference_short:
+    conference: Under Review
+    pdf: https://arxiv.org/pdf/2610.16344
+    arxiv: https://arxiv.org/abs/2610.16344
+    code:
+    page:
+    image: assets/img/stepwise-teaser-wide.png
+    image_alt: "STEPwise interface showing a math problem alongside generated diagnostic sub-questions."
+    summary: "Helping teachers locate reasoning breakdowns with stage-specific questions and rubrics."
+
+  - title: '"When to Hand Off, When to Work Together": Understanding Concurrent Human-Agent Interaction in Shared Co-Creative Workspaces'
+    authors: Kihoon Son, Hyewon Lee, DaEun Choi, <strong>Yoonsu Kim</strong>, Tae Soo Kim, Yoonjoo Lee, John Joon Young Chung, HyunJoon Jung, Juho Kim
+    conference_short:
+    conference: Under Review
+    pdf: https://arxiv.org/pdf/2603.02050
+    arxiv: https://arxiv.org/abs/2603.02050
+    code:
+    page: https://cleo.kixlab.org/
+    # Original Figure 1, arXiv:2603.02050v5 (CC BY 4.0), unchanged.
+    # https://arxiv.org/html/2603.02050v5/figures/problem.png
+    image: assets/img/cleo-teaser.png
+    image_alt: "A user changes a shared canvas to three columns while the agent reverts it to two, illustrating conflicting concurrent edits."
+    summary: 
+
   - title: "Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work"
     authors: <strong>Yoonsu Kim</strong>, Hyoungwook Jin, Hayeon Doh, Eunhye Kim, Dongyun Jung, Seungju Kim, Kiyoon Choi, Jinho Son, Juho Kim
     conference_short: 
