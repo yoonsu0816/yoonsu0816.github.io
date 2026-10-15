@@ -20,7 +20,7 @@
 
 :root { --global-bg-color: #ffffff; --global-code-bg-color: rgba(181, 9, 172, 0.05); --global-text-color: #000000; --global-text-color-light: #828282; --global-theme-color: #002D72; --global-hover-color: #ffb81c; --global-footer-bg-color: #1c1c1c; --global-footer-text-color: #e8e8e8; --global-footer-link-color: #ffffff; --global-distill-app-color: #828282; }
 
-@media (prefers-color-scheme: dark) { :root { --global-theme-color: rgb(36, 150, 203);}}
+html[data-theme="dark"] { --global-theme-color: rgb(36, 150, 203); --global-bg-color: #20212b; --global-text-color: #dadbdf; }
 
 blockquote { background: var(--global-bg-color); border-left: 2px solid var(--global-theme-color); margin: 1.5em 10px; padding: 0.5em 10px; font-size: 1.2rem; }
 
@@ -37,15 +37,19 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 .publications h2.year { color: #e8e8e8; border-top: 1px solid #e8e8e8; margin-top: 2rem; margin-bottom: 0rem; text-align: right; }
 
 .publications h3 { margin-bottom: 0.8rem; color:#828282; border-left: 3px solid #002D72; padding-left: 0.6rem; }
-@media (prefers-color-scheme: dark){.publications h3 { margin-bottom: 0.8rem; color:#ced4da; border-left: 3px solid rgb(36, 150, 203); padding-left: 0.6rem; }}
+html[data-theme="dark"] .publications h3 { margin-bottom: 0.8rem; color:#ced4da; border-left: 3px solid rgb(36, 150, 203); padding-left: 0.6rem; }
 
 .publications ol.bibliography { list-style: none; padding: 0; margin-top: 0; }
 
-.publications ol.bibliography li { min-height: 110px; margin-bottom: 1.2rem; border-radius: 8px; padding: 0.5rem 0.5rem 0.5rem 0; transition: background-color 0.2s ease; }
+.publications ol.bibliography li { min-height: 110px; margin-bottom: 0; padding: 20px 0; transition: background-color 0.2s ease; }
+
+.publications ol.bibliography li + li { border-top: 1px solid #eeeeee; }
+
+html[data-theme="dark"] .publications ol.bibliography li + li { border-top-color: #363740; }
 
 .publications ol.bibliography li:hover { background-color: rgba(0, 45, 114, 0.04); }
 
-@media (prefers-color-scheme: dark) { .publications ol.bibliography li:hover { background-color: rgba(36, 150, 203, 0.08); } }
+html[data-theme="dark"] .publications ol.bibliography li:hover { background-color: rgba(36, 150, 203, 0.08); }
 
 .publications ol.bibliography li .abbr { width: 200px; flex-shrink: 0; margin-bottom: 0.5rem; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
 
@@ -57,7 +61,10 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .abbr .award { color: var(--global-theme-color) !important; border: 1px solid var(--global-theme-color); }
 
-.publications ol.bibliography li .title { font-weight: bolder; }
+.publications ol.bibliography li .title { font-size: 16px; font-weight: 600; line-height: 1.5; }
+
+.publications ol.bibliography li .author,
+.publications ol.bibliography li .periodical { font-size: 15px; line-height: 1.6; }
 
 .publications ol.bibliography li .author a { border-bottom: 1px var(--global-theme-color); }
 
@@ -69,10 +76,8 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .links a.btn:hover { color: #fff; background-color: #002D72; border: 1px solid #002D72; font-weight: 600; }
 
-@media (prefers-color-scheme: dark) {
-.publications ol.bibliography li .links a.btn { color: #FFFFFF; border: 1px solid #FFFFFF; padding-left: 0.6rem; padding-right: 0.6rem; padding-top: 0.15rem; padding-bottom: 0.15rem; border-radius: 20px; transition: all 0.2s ease; }
-.publications ol.bibliography li .links a.btn:hover { color: #20212b; border: 1px solid rgb(36, 150, 203); background-color: rgb(36, 150, 203); font-weight: 600; }
-}
+html[data-theme="dark"] .publications ol.bibliography li .links a.btn { color: #FFFFFF; border: 1px solid #FFFFFF; padding-left: 0.6rem; padding-right: 0.6rem; padding-top: 0.15rem; padding-bottom: 0.15rem; border-radius: 20px; transition: all 0.2s ease; }
+html[data-theme="dark"] .publications ol.bibliography li .links a.btn:hover { color: #20212b; border: 1px solid rgb(36, 150, 203); background-color: rgb(36, 150, 203); font-weight: 600; }
 
 .publications ol.bibliography li .hidden { font-size: 0.875rem; max-height: 0px; overflow: hidden; text-align: justify; -webkit-transition: 0.15s ease; -moz-transition: 0.15s ease; -ms-transition: 0.15s ease; -o-transition: 0.15s ease; transition: all 0.15s ease; }
 
@@ -86,9 +91,11 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li div.abstract.hidden.open { border-color: var(--global-text-color); }
 
-.publications ol.bibliography li .teaser { box-shadow: 0 0 8px rgba(0,0,0,0.15); width: 100%; height: auto; object-fit: contain; display: block; }
+.publications ol.bibliography li .teaser-frame { width: 200px; height: 140px; display: flex; align-items: center; justify-content: center; }
 
-@media (prefers-color-scheme: dark) { .publications ol.bibliography li .teaser { box-shadow: 0 0 8px rgba(0,0,0,0.4); } }
+.publications ol.bibliography li .teaser { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+
+html[data-theme="dark"] .publications ol.bibliography li .teaser { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3); }
 
 .news { margin-bottom: 1.5rem; }
 
@@ -96,10 +103,10 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .news ul li { display: flex; align-items: baseline; gap: 1rem; padding: 0.45rem 0; border-bottom: 1px solid #f0f0f0; }
 
-@media (prefers-color-scheme: dark) { .news ul li { border-bottom: 1px solid #2e2f3a; } }
+html[data-theme="dark"] .news ul li { border-bottom: 1px solid #2e2f3a; }
 
 .news-date { font-size: 0.82rem; color: #999; white-space: nowrap; min-width: 5.5rem; }
 
-@media (prefers-color-scheme: dark) { .news-date { color: #888; } }
+html[data-theme="dark"] .news-date { color: #888; }
 
-.news-content { font-size: 0.95rem; line-height: 1.5; }
+.news-content { font-size: 16px; line-height: 1.5; }
