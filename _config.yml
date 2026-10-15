@@ -7,8 +7,13 @@ email: "yoonsu16@kaist.ac.kr"
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: HCI Researcher, KAIST, KIXLAB, Human-Computer Interaction, User Interface, Interaction Design, Research, Researcher, Graduate Student, Ph.D. Student, 
-description: Yoonsu Kim's academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+description: "Yoonsu Kim is a Ph.D. student at KAIST's KIXLAB researching human-AI interaction, cognitive collaboration with AI, and AI for education. Explore research and publications."
+seo_title: "Yoonsu Kim | Human-AI Interaction Researcher at KAIST"
+url: https://yoonsu0816.github.io
+baseurl: ""
+canonical: https://yoonsu0816.github.io/
+lang: en-US
+affiliation_link: https://www.kixlab.org/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -34,7 +39,7 @@ auto_dark_mode: true
 # Font
 # You can use this option to choose between Serif or Sans Serif fonts.
 # font: "Sans Serif" # or "Sans Serif"
-font: "Secular One" # or "Sans Serif"
+font: "Nunito Sans"
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
@@ -56,3 +61,4 @@ exclude:
   - LICENSE
   - minimal-light.gemspec
   - html_source_file/
+  - scripts/

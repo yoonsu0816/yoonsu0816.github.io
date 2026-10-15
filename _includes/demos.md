@@ -1,22 +1,21 @@
 <div class="publications">
-<ol class="bibliography">
-
 <h3>Posters, Demos, Workshop Papers</h3>
+<ol class="bibliography">
 
 {% for link in site.data.demos.main %}
 
-<li>
+<li id="paper-{{ link.title | slugify }}">
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="padding-right: 15px;padding-left: 15px;">
     {% if link.conference_short %} 
     <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
     {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1">
+    <div class="teaser-frame"><img src="{{ link.image }}" alt="{{ link.title | escape }}" class="teaser img-fluid z-depth-1"></div>
     {% endif %}
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{% if link.acmdl %}{{ link.acmdl }}{% elsif link.arxiv %}{{ link.arxiv }}{% elsif link.pdf %}{{ link.pdf }}{% endif %}">{{ link.title }}</a></div>
+      {% include paper-title.html paper=link %}
       <div class="author">{{ link.authors }}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
@@ -56,4 +55,3 @@
 
 </ol>
 </div>
-

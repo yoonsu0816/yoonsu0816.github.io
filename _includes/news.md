@@ -1,5 +1,5 @@
 <div class="news">
-  <h2>News</h2>
+  <h2 id="news">News</h2>
   <ul>
   {% for item in site.data.news.main %}
     <li>

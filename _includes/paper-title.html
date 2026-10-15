@@ -1,0 +1,2 @@
+{% assign paper_link = include.paper.acmdl | default: include.paper.arxiv | default: include.paper.pdf | default: include.paper.page %}
+<div class="title">{% if paper_link %}<a href="{{ paper_link | escape }}">{{ include.paper.title | escape }}</a>{% else %}<span>{{ include.paper.title | escape }}</span>{% endif %}</div>
