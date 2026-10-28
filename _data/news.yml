@@ -1,4 +1,7 @@
 main:
+  - date: "Nov. 2026"
+    content: "🇺🇸 Attending <strong>UIST 2026</strong> in Detroit to present and demo <a href=\"https://contexty.kixlab.org/\" target=\"_blank\">Contexty</a>! Would love to connect 🫶"
+
   - date: "Aug. 2026"
     content: "🎉 Our paper <a>Hypothesize and Verify: Natural-Language Explanations of Vision Model Errors</a> has been accepted to <strong>TMLR</strong>!"
 
