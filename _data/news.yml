@@ -1,5 +1,8 @@
 main:
   - date: "Nov. 2026"
+    content: "🎉 Our paper <a href=\"https://arxiv.org/abs/2504.00843\" target=\"_blank\">Diagnosing Students' Cognitive Skills from Handwritten Math Work with Large Language Models</a> has been accepted to <strong>LAK 2027</strong>!"
+
+  - date: "Nov. 2026"
     content: "🇺🇸 Attending <strong>UIST 2026</strong> in Detroit to present and demo <a href=\"https://contexty.kixlab.org/\" target=\"_blank\">Contexty</a>! Would love to connect 🫶"
 
   - date: "Aug. 2026"

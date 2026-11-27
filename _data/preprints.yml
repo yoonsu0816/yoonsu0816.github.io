@@ -39,18 +39,6 @@ main:
     image_alt: "A user changes a shared canvas to three columns while the agent reverts it to two, illustrating conflicting concurrent edits."
     summary: 
 
-  - title: "Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work"
-    authors: <strong>Yoonsu Kim</strong>, Hyoungwook Jin, Hayeon Doh, Eunhye Kim, Dongyun Jung, Seungju Kim, Kiyoon Choi, Jinho Son, Juho Kim
-    conference_short: 
-    conference: Under Review
-    pdf: https://arxiv.org/pdf/2504.00843.pdf
-    arxiv: https://arxiv.org/abs/2504.00843
-    code:
-    page: 
-    image: assets/img/mathcog-teaser.png
-    # notes: Oral Presentation
-
-
   # - title: "LLM-as-a-tutor in EFL Writing Education: Focusing on Evaluation of Student-LLM Interaction"
   #   authors: Jieun Han, Haneul Yoo, Junho Myung, Minsun Kim, Hyunseung Lim, <strong>Yoonsu Kim</strong>, Tak Yeon Lee, Hwajung Hong, Juho Kim, So-Yeon Ahn, Alice Oh
   #   conference_short: 

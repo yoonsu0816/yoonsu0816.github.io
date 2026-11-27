@@ -1,5 +1,15 @@
 main:
 
+  - title: "Diagnosing Students' Cognitive Skills from Handwritten Math Work with Large Language Models"
+    authors: <strong>Yoonsu Kim</strong>, Hyoungwook Jin, Hayeon Doh, Eunhye Kim, Dongyun Jung, Seungju Kim, Kiyoon Choi, Jinho Son, Juho Kim
+    conference_short: LAK
+    conference: Accepted to <strong>LAK 2027</strong>
+    pdf: https://arxiv.org/pdf/2504.00843.pdf
+    arxiv: https://arxiv.org/abs/2504.00843
+    code:
+    page:
+    image: assets/img/mathcog-teaser.png
+
   - title: "Hypothesize and Verify: Natural-Language Explanations of Vision Model Errors"
     authors: Hyeon-Woo Nam, <strong>Yoonsu Kim</strong>, Kihoon Son, Juho Kim, Tae-Hyun Oh
     conference_short: TMLR
