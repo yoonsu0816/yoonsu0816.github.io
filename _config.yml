@@ -15,19 +15,29 @@ canonical: https://yoonsu0816.github.io/
 lang: en-US
 affiliation_link: https://www.kixlab.org/
 
-# Links 
+# Tagline shown above "About Me"; the last words rotate through the list below.
+tagline_prefix: "Designing AI that"
+tagline_keywords:
+  - understands your intent
+  - shares your context
+  - keeps you in control
+  - helps students learn
+  - explains its own mistakes
+
+# Links
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=gWt9qTUAAAAJ&hl=en
-cv_link: assets/files/Yoonsu Kim CV.pdf
+cv_link: assets/files/Yoonsu-Kim-CV.pdf
 github_link: https://github.com/yoonsu0816
 linkedin: https://www.linkedin.com/in/yoonsu-kim-a02423162/
 twitter: https://twitter.com/yoons__u
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: assets/img/yoonsu3.png
-favicon: assets/img/yoonsu-favicon.png
-favicon_dark: assets/img/yoonsu-favicon.png
+avatar: assets/img/yoonsu-avatar.webp
+og_image: assets/img/yoonsu-og.jpg # JPEG for link previews (some platforms don't support WebP)
+favicon: assets/img/yoonsu-favicon-192.png
+favicon_dark: assets/img/yoonsu-favicon-192.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."

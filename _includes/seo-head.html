@@ -1,7 +1,8 @@
 {% assign canonical_url = site.canonical %}
 {% assign page_title = page.seo_title | default: site.seo_title %}
 {% assign description = page.description | default: site.description %}
-{% assign portrait_url = canonical_url | append: site.avatar %}
+{% assign share_image = site.og_image | default: site.avatar %}
+{% assign portrait_url = canonical_url | append: share_image %}
 <title>{{ page_title | escape }}</title>
 <meta name="description" content="{{ description | escape }}">
 <meta name="author" content="{{ site.title | escape }}">
@@ -72,6 +73,8 @@
             "@id": {{ paper_id | jsonify }},
             "headline": {{ paper.title | jsonify }},
             "url": {{ paper_url | jsonify }},
+            {% if paper.abstract %}"abstract": {{ paper.abstract | jsonify }},{% endif %}
+            {% if paper.summary %}"description": {{ paper.summary | jsonify }},{% endif %}
             "author": [
               {% for author in authors %}
               {% assign author_name = author | remove: '*' | strip %}

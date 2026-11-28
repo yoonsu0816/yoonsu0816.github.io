@@ -8,19 +8,25 @@ main:
     arxiv: https://arxiv.org/abs/2504.00843
     code:
     page:
-    image: assets/img/mathcog-teaser.png
+    image: assets/img/mathcog-teaser.webp
+    summary: "We built MathCog, a benchmark of 3,036 teacher-annotated verdicts on students' handwritten math, and tested 18 LLMs. All scored below 0.5 F1 and struggled most with vague evidence, often treating vague cues as clear ones, overthinking, and hallucinating evidence."
+    abstract: >-
+      Students' handwritten math work provides a rich resource for diagnosing cognitive skills, as it captures intermediate reasoning beyond final answers. We investigate how current large language models (LLMs) perform in diagnosing cognitive skills from such work. However, student responses vary widely, often omitting steps or providing only vague, contextually implicit evidence. Despite recent advances in LLMs' multimodal and reasoning capabilities, their performance under such conditions remains underexplored. To address this gap, we constructed MathCog, a benchmark dataset containing 3,036 diagnostic verdicts across 639 student responses to 110 math problems, annotated by teachers using TIMSS-grounded cognitive skill checklists with evidential strength labels (Evident/Vague). Evaluating 18 LLMs, we find that (1) all models underperform (F1 < 0.5) regardless of capability, and (2) performance degrades sharply under vague evidence. Error analysis reveals systematic patterns: models frequently misattribute Vague evidence as Evident, overthink minimal cues, and hallucinate nonexistent evidence. We discuss implications for evidence-aware, teacher-in-the-loop designs for LLM-based cognitive diagnosis in educational settings.
 
   - title: "Hypothesize and Verify: Natural-Language Explanations of Vision Model Errors"
     authors: Hyeon-Woo Nam, <strong>Yoonsu Kim</strong>, Kihoon Son, Juho Kim, Tae-Hyun Oh
     conference_short: TMLR
     conference: Accepted to <strong>TMLR</strong>
-    pdf: 
+    pdf: https://openreview.net/forum?id=TVO84EFoTu
     arxiv: 
     video: 
     code:
     page: 
     # notes: Oral Presentation
-    image: assets/img/nemo-teaser.png
+    image: assets/img/nemo-teaser.webp
+    summary: "When a vision classifier gets an image wrong, SciTX explains why like a scientist: it hypothesizes candidate causes and verifies each with a counterfactual image or prompt edit. On NEMO, our benchmark of 1,200 misclassified images, it beats retrieval- and MLLM-based baselines, and 30 AI practitioners ranked it first on all five helpfulness dimensions."
+    abstract: >-
+      LLM- and agent-based assistants now bring non-experts into direct ML work, where they probe model failures by asking the assistant in plain language. When such a classifier misclassifies an image, the non-expert needs a reliable account of why. Two obstacles stand in the way. No benchmark scores free-form natural-language explanations of such errors, and existing retrieval-based methods can only return sentences from a fixed error corpus. We close both. NEMO is a task and benchmark of 1,200 misclassified images across ImageNet-R, ObjectNet, and ImageNet-D, each varying along a controlled factor (artistic style, viewpoint, low-level attributes), scored by an LLM-as-a-Judge (LLM Match) protocol that asks whether the explanation describes that factor. SciTX is a generation-based method that emulates the scientific method: retrieve observations, hypothesize candidate causes, verify each with a counterfactual intervention, and retain the hypothesis whose intervention shifts the model's prediction farthest toward the ground-truth class. The shift is captured by our Counterfactual Explanation Impact (CEI), which serves as both SciTX's selection signal and a complementary evaluation metric. On NEMO, SciTX outperforms retrieval-based and MLLM-augmented baselines on both LLM Match and CEI, and 30 AI practitioners rank it first across all five helpfulness dimensions, including factuality, specificity, and actionability.
 
   - title: "Contexty: Capturing and Organizing In-situ Thoughts for Context-Aware AI Support"
     authors: <strong>Yoonsu Kim</strong>, Chanbin Park, Kihoon Son, Saelyne Yang, Juho Kim
@@ -32,7 +38,10 @@ main:
     code:
     page: https://contexty.kixlab.org/
     # notes: Oral Presentation
-    image: assets/img/contexty-teaser.png
+    image: assets/img/contexty-teaser.webp
+    summary: "AI rarely sees the thinking behind people's work. Contexty captures in-situ thought snippets and lets users organize, inspect, and revise them as AI context; in a study (N=12) it improved task awareness and sense of control, and participants preferred snippet-grounded AI responses 78.1% of the time."
+    abstract: >-
+      During complex knowledge work, people engage in iterative sensemaking: interpreting information, connecting ideas, and refining their understanding. Yet in current human-AI collaboration, these cognitive processes are difficult to share and organize for AI. They arise in situ and are rarely captured without interrupting the task, and even when expressed, remain scattered or reduced to system-generated summaries that fail to reflect users' cognitive processes. We address this challenge by enabling AI context that is grounded in users' cognitive traces and can be directly inspected and revised by the user. We first explore this through a probe system that supports in-situ snippet memoing, allowing users to easily share their cognitive moves. Our study (N=10) highlights the value of capturing such context and the challenge of organizing it once accumulated. We then present Contexty, which supports users in inspecting and refining these contexts to better reflect their understanding of the task. Our evaluation (N=12) showed that Contexty improved task awareness, thought structuring, and users' sense of authorship and control, with participants preferring snippet-grounded AI responses over non-grounded ones (78.1%). We discuss how capturing and organizing users' cognitive context enables AI as a context-aware collaborator while preserving user agency.
 
   - title: "IntentFlow: Investigating Fluid Dynamics of Intent Communication in Generative AI"
     authors: <strong>Yoonsu Kim</strong>, Kihoon Son, Seoyoung Kim, Brandon Chin, Juho Kim
@@ -45,7 +54,10 @@ main:
     video: https://youtu.be/nUnbghA9P2Y
     code:
     # notes: Oral Presentation
-    image: assets/img/intentflow-teaser.png
+    image: assets/img/intentflow-teaser.webp
+    summary: "From a review of 46 HCI papers, we identify four aspects of communicating intent to generative AI: articulation, exploration, management, and synchronization. A study (N=12) with IntentFlow, a probe supporting all four, showed this reduces cognitive effort and improves users' control and understanding of how outputs match their intent."
+    abstract: >-
+      Generative AI shifts interaction toward intent-based outcome specification, despite user intents being inherently vague, fluid, and evolving. While a growing body of HCI research has proposed diverse interaction techniques to support this process, there is limited understanding of what the key aspects of intent communication are and how they interplay to shape users' workflows. To bridge this gap, we first conduct a systematic literature review of 46 HCI papers and identify four core aspects of intent communication support: intent articulation, exploration, management, and synchronization. To investigate how these aspects interplay in practice, we developed IntentFlow, a research probe that embodies all four aspects for a writing task, and conducted a comparative study (N=12). Our action-level behavioral analysis reveals that comprehensive support enables verification-driven refinement and progressive intent curation, reduces cognitive effort, and improves users' sense of control and understanding of intent-output alignment. We conclude with design implications for building generative AI systems that support intent communication as a dynamic, iterative process.
   
   - title: "Understanding Users’ Dissatisfaction with ChatGPT Responses: Types, Resolving Tactics, and the Effect of Knowledge Level"
     authors: <strong>Yoonsu Kim</strong>, Jueon Lee, Seoyoung Kim, Jaehyuk Park, Juho Kim
@@ -57,7 +69,10 @@ main:
     code: 
     page: https://chatgpt-analysis.kixlab.org/
     toappear: 
-    image: assets/img/prj-chatgpt-teaser.png
+    image: assets/img/prj-chatgpt-teaser.webp
+    summary: "We collected 511 dissatisfying ChatGPT responses from 107 users. Failing to grasp user intent was the most frequent problem and inaccuracy the most severe; 72% of dissatisfaction went unresolved, and users with less LLM knowledge faced more accuracy issues yet put in less effort to fix them."
+    abstract: >-
+      Large language models (LLMs) with chat-based capabilities, such as ChatGPT, are widely used in various workflows. However, due to a limited understanding of these large-scale models, users struggle to use this technology and experience different kinds of dissatisfaction. Researchers have introduced several methods, such as prompt engineering, to improve model responses. However, they focus on enhancing the model's performance in specific tasks, and little has been investigated on how to deal with the user dissatisfaction resulting from the model's responses. Therefore, with ChatGPT as the case study, we examine users' dissatisfaction along with their strategies to address the dissatisfaction. After organizing users' dissatisfaction with LLM into seven categories based on a literature review, we collected 511 instances of dissatisfactory ChatGPT responses from 107 users and their detailed recollections of dissatisfactory experiences, which we released as a publicly accessible dataset. Our analysis reveals that users most frequently experience dissatisfaction when ChatGPT fails to grasp their intentions, while they rate the severity of dissatisfaction related to accuracy the highest. We also identified four tactics users employ to address their dissatisfaction and their effectiveness. We found that users often do not use any tactics to address their dissatisfaction, and even when using tactics, 72% of dissatisfaction remained unresolved. Moreover, we found that users with low knowledge of LLMs tend to face more dissatisfaction on accuracy while they often put minimal effort in addressing dissatisfaction. Based on these findings, we propose design implications for minimizing user dissatisfaction and enhancing the usability of chat-based LLM.
     # notes: Oral Presentation
 
   - title: "AI-to-Human Actuation: AI Proactively Induces Humans towards Favorable Sensing Conditions"
@@ -69,7 +84,10 @@ main:
     pdf: https://dl.acm.org/doi/pdf/10.1145/3580812
     video: https://www.youtube.com/watch?v=yUSUkovPLjg&feature=youtu.be
     # bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: assets/img/AHA-teaser.png
+    image: assets/img/AHA-teaser.webp
+    summary: "Instead of passively watching people, what if home AI sensors nudged residents into conditions they can see best, such as facing the camera? We built a taxonomy of such actuations, deployed them in a sensor-rich home with 20 participants, and showed substantially better inferences than passive sensing."
+    abstract: >-
+      Imagine a near-future smart home. Home-embedded visual AI sensors continuously monitor the resident, inferring her activities and internal states that enable higher-level services. Here, as home-embedded sensors passively monitor a free person, good inferences happen randomly. The inferences' confidence highly depends on how congruent her momentary conditions are to the conditions favored by the AI models, e.g., front-facing or unobstructed. We envision new strategies of AI-to-Human Actuation (AHA) that empower the sensory AIs with proactive actuation so that they induce the person's conditions to be more favorable to the AIs. In this light, we explore the initial feasibility and efficacy of AHA in the context of home-embedded visual AIs. We build a taxonomy of actuations that could be issued to home residents to benefit visual AIs. We deploy AHA in an actual home rich in sensors and interactive devices. With 20 participants, we comprehensively study their experiences with proactive actuation blended with their usual home routines. We also demonstrate the substantially improved inferences of the actuation-empowered AIs over the passive sensing baseline. This paper sets forth an initial step towards interweaving human-targeted AIs and proactive actuation to yield more chances for high-confidence inferences without sophisticating the model, in order to improve robustness against unfavorable conditions.
     # notes: Early Accept
   
 

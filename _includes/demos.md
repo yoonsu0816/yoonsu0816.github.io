@@ -6,47 +6,53 @@
 
 <li id="paper-{{ link.title | slugify }}">
 <div class="pub-row">
-  <div class="col-sm-3 abbr" style="padding-right: 15px;padding-left: 15px;">
+  <div class="col-sm-3 abbr">
     {% if link.conference_short %} 
     <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
     {% if link.image %} 
-    <div class="teaser-frame"><img src="{{ link.image }}" alt="{{ link.title | escape }}" class="teaser img-fluid z-depth-1"></div>
+    <a class="teaser-frame" href="{{ link.image | replace: '.webp', '-large.webp' }}" aria-label="Show details: {{ link.title | escape }}"><img src="{{ link.image }}" alt="{{ link.title | escape }}" class="teaser" loading="lazy" decoding="async"></a>
     {% endif %}
   </div>
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+  <div class="col-sm-9">
       {% include paper-title.html paper=link %}
       <div class="author">{{ link.authors }}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
     <div class="links">
       {% if link.arxiv %}
-      <a href="{{ link.arxiv }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Paper</a>
+      <a href="{{ link.arxiv }}" class="btn" target="_blank" rel="noopener">Paper</a>
       {% elsif link.pdf %}
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Paper</a>
+      <a href="{{ link.pdf }}" class="btn" target="_blank" rel="noopener">Paper</a>
       {% endif %}
       {% if link.acmdl %} 
-      <a href="{{ link.acmdl }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">ACM DL</a>
+      <a href="{{ link.acmdl }}" class="btn" target="_blank" rel="noopener">ACM DL</a>
       {% endif %}
       {% if link.page %} 
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
+      <a href="{{ link.page }}" class="btn" target="_blank" rel="noopener">Project Page</a>
       {% endif %}
       {% if link.code %} 
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+      <a href="{{ link.code }}" class="btn" target="_blank" rel="noopener">Code</a>
       {% endif %}
       {% if link.video %} 
-      <a href="{{ link.video }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Video</a>
+      <a href="{{ link.video }}" class="btn" target="_blank" rel="noopener">Video</a>
       {% endif %}
       {% if link.bibtex %} 
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
+      <a href="{{ link.bibtex }}" class="btn" target="_blank" rel="noopener">BibTeX</a>
       {% endif %}
       {% if link.notes %} 
-      <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
+      <strong class="pub-note">{{ link.notes }}</strong>
       {% endif %}
       {% if link.others %} 
       {{ link.others }}
       {% endif %}
     </div>
+    {% if link.summary or link.abstract %}
+    <div class="pub-details" hidden>
+      {% if link.summary %}<p class="pub-tldr">{{ link.summary }}</p>{% endif %}
+      {% if link.abstract %}<p class="pub-abstract">{{ link.abstract }}</p>{% endif %}
+    </div>
+    {% endif %}
   </div>
 </div>
 </li>

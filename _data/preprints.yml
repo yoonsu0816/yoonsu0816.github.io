@@ -8,9 +8,11 @@ main:
     arxiv: https://arxiv.org/abs/2610.06328
     code:
     page:
-    image: assets/img/cognitive-delegation-teaser.png
+    image: assets/img/cognitive-delegation-teaser.webp
     image_alt: "Reasoning annotation interface and the distribution of user- and AI-initiated reasoning steps."
-    summary: "What work do people intend to delegate—and what does the AI take on by itself?"
+    summary: "What work do people intend to delegate—and what does the AI take on by itself? From 992 annotations of LLM reasoning steps by 24 users, we found about half (48.6%) were AI-initiated, and propose ways to make delegation more deliberate, with AI-initiated decisions that users can inspect and revise."
+    abstract: >-
+      Large language models (LLMs) often perform intermediate cognitive work while carrying out users' requests, yet it remains unclear which parts users intended to delegate and how they wanted to remain involved. This matters because consequential choices may go unnoticed, limiting users' ability to steer the process, while reviewing every step would make delegation burdensome. We examined this with 24 LLM users across three knowledge-work tasks, collecting 992 retrospective annotations of reasoning steps. From this, we developed taxonomies of LLM cognitive work, delegation enactment, and desired delegation protocols at the reasoning-step level. Our analysis revealed that participants viewed about half of all steps (48.6%) as AI-initiated, meaning the AI took on work they had not requested. Desired involvement varied with cognitive work and delegation enactment, even when contributions matched participants' intent. We propose design implications and sketches for supporting more deliberate cognitive delegation through flexible protocols and inspectable, revisable AI-initiated decisions.
     # notes: Oral Presentation
 
   - title: "STEPwise: Supporting Teachers in Diagnosing Students' Mathematical Problem-Solving Skills through LLM-Generated Questions and Rubrics"
@@ -21,9 +23,11 @@ main:
     arxiv: https://arxiv.org/abs/2610.16344
     code:
     page:
-    image: assets/img/stepwise-teaser-wide.png
+    image: assets/img/stepwise-teaser-wide.webp
     image_alt: "STEPwise interface showing a math problem alongside generated diagnostic sub-questions."
-    summary: "Helping teachers locate reasoning breakdowns with stage-specific questions and rubrics."
+    summary: "Helping teachers locate reasoning breakdowns with stage-specific questions and rubrics. STEP, co-designed with math education experts, breaks problem-solving into four stages and eight sub-skills; in a classroom study with 5 teachers and 64 students, STEPwise helped pinpoint where students' reasoning failed."
+    abstract: >-
+      Problem-solving is central to mathematics education. However, diagnosing where students' reasoning breaks down requires individualized probing and consistent criteria that teachers cannot sustain at classroom scale. We introduce STEP (STage-based Evaluation of Problem-solving skills), co-designed with six mathematics education experts, which operationalizes problem-solving as four stages and eight diagnostic sub-skills. By specifying what evidence to elicit and assess at each stage, STEP enables an LLM pipeline to generate stage-specific questions and rubrics for any math word problem, reducing the manual design of diagnostic materials. An expert review (N=8) assessed the pedagogical validity of the generated materials and informed STEPwise, a teacher-in-the-loop system for diagnostic material generation and process-level assessment. In a classroom study with 5 teachers and 64 students, STEPwise helped teachers and students locate reasoning breakdowns and supported students in reflecting on their reasoning. Together, STEP and STEPwise offer a structured approach to fine-grained diagnosis at classroom scale.
 
   - title: '"When to Hand Off, When to Work Together": Understanding Concurrent Human-Agent Interaction in Shared Co-Creative Workspaces'
     authors: Kihoon Son, Hyewon Lee, DaEun Choi, <strong>Yoonsu Kim</strong>, Tae Soo Kim, Yoonjoo Lee, John Joon Young Chung, HyunJoon Jung, Juho Kim
@@ -35,9 +39,11 @@ main:
     page: https://cleo.kixlab.org/
     # Original Figure 1, arXiv:2603.02050v5 (CC BY 4.0), unchanged.
     # https://arxiv.org/html/2603.02050v5/figures/problem.png
-    image: assets/img/cleo-teaser.png
+    image: assets/img/cleo-teaser.webp
     image_alt: "A user changes a shared canvas to three columns while the agent reverts it to two, illustrating conflicting concurrent edits."
-    summary: 
+    summary: "When people and an AI agent work on the same canvas at once, how do they divide the work? In two studies with professional designers, users jumped in during a third of turns (33.7%) to add new ideas or take over subtasks, but held back when the agent misread their edits, which led to a decision model for concurrent collaboration."
+    abstract: >-
+      Shared co-creative workspaces allow users to contribute while agents execute. Yet how users adjust their participation as their work and the agent's execution shape one another remains less understood. We conducted two design probe studies with professional designers. In Study 1 (N=10), participants identified opportunities to contribute by observing the agent's progress, but avoided intervention when the agent misinterpreted their edits. Therefore, we developed CLEO, a second probe that tracks user actions and selectively updates its plan. In Study 2 (N=12), we analyzed 255 interaction turns and stimulated recall interviews, identifying five action categories, ten codes, six triggers, and four enabling factors. Participants engaged in concurrent interaction during 33.73% of turns, expressing newly recognized design ideas or preferences through edits and changing the division of work by completing pending subtasks or independently developing copies of unfinished outputs. We present a decision model and five design implications for concurrent human-agent collaboration.
 
   # - title: "LLM-as-a-tutor in EFL Writing Education: Focusing on Evaluation of Student-LLM Interaction"
   #   authors: Jieun Han, Haneul Yoo, Junho Myung, Minsun Kim, Hyunseung Lim, <strong>Yoonsu Kim</strong>, Tak Yeon Lee, Hwajung Hong, Juho Kim, So-Yeon Ahn, Alice Oh
@@ -46,4 +52,4 @@ main:
   #   pdf: https://arxiv.org/pdf/2310.05191.pdf
   #   arxiv: https://arxiv.org/abs/2310.05191
   #   code:
-  #   image: assets/img/FABRIC-teaser.png
+  #   image: assets/img/FABRIC-teaser.webp

@@ -1,0 +1,6 @@
+{% if site.tagline_keywords %}
+<p class="tagline">
+  <span class="visually-hidden">{{ site.tagline_prefix }} {{ site.tagline_keywords | join: ', ' }}.</span>
+  <span aria-hidden="true">{{ site.tagline_prefix }} <span class="tagline-word" data-words="{{ site.tagline_keywords | jsonify | escape }}">{{ site.tagline_keywords | first }}</span></span>
+</p>
+{% endif %}

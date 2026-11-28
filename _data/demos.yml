@@ -8,7 +8,10 @@ main:
     acmdl: 
     pdf: assets/files/icml_nemo.pdf
     code:
-    image: assets/img/icml_nemo-teaser.png
+    image: assets/img/icml_nemo-teaser.webp
+    summary: "When a vision classifier errs, users need to know why. NEMO is a benchmark for free-form explanations of vision model errors with an LLM-as-a-Judge protocol, and our method SciTX observes, hypothesizes, and tests counterfactual interventions, outperforming baselines and ranking first with AI practitioners."
+    abstract: >-
+      With the rise of agentic LLM systems, non-experts increasingly interact with vision classifiers through natural language. When a classifier misclassifies an image, users need a faithful account of why. Such explanations help users diagnose failure modes and debug the model. Progress on this need is blocked by two gaps. First, no benchmark evaluates free-form natural-language explanations of vision model errors. Second, existing retrieval-based methods are limited to a fixed corpus of error sentences and cannot describe failure modes outside it. We address both gaps. We introduce NEMO, a task and benchmark, paired with an LLM-as-a-Judge protocol that scores explanations for whether they describe the failure factor. We then propose SciTX, a generation-based method powered by Multimodal Large Language Models (MLLMs). SciTX is composed of a four-stage pipeline: observation, hypothesis, experiment, and conclusion. The pipeline retrieves contrastive observations, generates candidate hypotheses, validates each via a counterfactual intervention, and selects the hypothesis whose intervention shifts the model's prediction most toward the ground-truth class. SciTX outperforms retrieval-based and MLLM-augmented baselines. A human study with AI practitioners also ranks SciTX first.
 
   - title: "STEPwise: Diagnosing Students’ Math Problem-Solving Skills via LLM-Generated Stepwise Sub-Questions"
     authors: <strong>Yoonsu Kim</strong>, Hayeon Doh, Eunhye Kim, Jinho Son, Juho Kim
@@ -19,7 +22,10 @@ main:
     pdf: assets/files/AIED_stepwise.pdf
     video: https://youtu.be/cyquqLOIEoo
     code:
-    image: assets/img/aied_stepwise.png
+    image: assets/img/aied_stepwise.webp
+    summary: "A teacher-in-the-loop system that makes students' math reasoning visible stage by stage. Given a word problem, it generates eight stage-specific sub-questions with three-tier rubrics for teachers to review, then scores student responses into a diagnostic report."
+    abstract: >-
+      Diagnosing students' mathematical problem-solving skills at scale is challenging due to the difficulty of eliciting fine-grained reasoning and constructing problem-specific rubrics. We present STEPwise, a teacher-in-the-loop system that supports the full workflow of process-level diagnosis, from diagnostic material generation to student assessment. STEPwise is designed to make students' reasoning visible at each problem-solving stage and support structured, scalable process-level assessment in mathematics classrooms. STEPwise is grounded in STEP (STage-based Evaluation of Problem-solving skills), a diagnostic framework co-designed with six mathematics education experts that decomposes problem-solving into four stages and eight sub-skills. Given a math word problem, STEPwise automatically generates eight stage-specific sub-questions and corresponding three-tier rubrics using an LLM-based pipeline, which employs chain-of-thought problem solving, multi-verifier quality checking, and simulated student error generation. Teachers can review, edit, and provide feedback on all generated materials before deploying them to students. Once students submit responses, STEPwise scores them based on the rubrics and produces a diagnostic report summarizing each student's performance across reasoning stages.
 
   - title: "Applying the Gricean Maxims to a Human-LLM Interaction Cycle: Design Insights from a Participatory Approach"
     authors: <strong>Yoonsu Kim</strong>, Brandon Chin, Kihoon Son, Seoyoung Kim, Juho Kim
@@ -29,7 +35,10 @@ main:
     acmdl: https://dl.acm.org/doi/full/10.1145/3706599.3719759
     pdf: 
     code:
-    image: assets/img/chi25-lbw-teaser.png
+    image: assets/img/chi25-lbw-teaser.webp
+    summary: "LLMs often miss contextual nuance and user intent. Through participatory workshops with communication experts, designers, and end-users, we reinterpret the Gricean Maxims for human-LLM interaction and derive nine design considerations across interaction stages."
+    abstract: >-
+      While large language models (LLMs) are increasingly used to assist users in various tasks through natural language interactions, these interactions often fall short due to LLMs' limited ability to infer contextual nuances and user intentions, unlike humans. To address this challenge, we draw inspiration from the Gricean Maxims--human communication theory that suggests principles of effective communication--and aim to derive design insights for enhancing human-AI interactions (HAI). Through participatory design workshops with communication experts, designers, and end-users, we identified ways to apply these maxims across the stages of the HAI cycle. Our findings include reinterpreted maxims tailored to human-LLM contexts and nine actionable design considerations categorized by interaction stage. These insights provide a concrete framework for designing more cooperative and user-centered LLM-based systems, bridging theoretical foundations in communication with practical applications in HAI.
 
   - title: "LLM-as-a-tutor in EFL Writing Education: Focusing on Evaluation of Student-LLM Interaction"
     authors: Jieun Han, Haneul Yoo, Junho Myung, Minsun Kim, Hyunseung Lim, <strong>Yoonsu Kim</strong>, Tak Yeon Lee, Hwajung Hong, Juho Kim, So-Yeon Ahn, Alice Oh
@@ -39,7 +48,10 @@ main:
     acmdl: 
     pdf: 
     code:
-    image: assets/img/llm-as-a-tutor-teaser.png
+    image: assets/img/llm-as-a-tutor-teaser.webp
+    summary: "How should we judge an LLM as an English writing tutor? We propose three pedagogy-grounded metrics for EFL essay feedback, evaluated both by EFL experts on feedback quality and by learners on their own learning outcomes."
+    abstract: >-
+      In the context of English as a Foreign Language (EFL) writing education, LLM-as-a-tutor can assist students by providing real-time feedback on their essays. However, challenges arise in assessing LLM-as-a-tutor due to differing standards between educational and general use cases. To bridge this gap, we integrate pedagogical principles to assess student-LLM interaction. First, we explore how LLMs can function as English tutors, providing effective essay feedback tailored to students. Second, we propose three metrics to evaluate LLM-as-a-tutor specifically designed for EFL writing education, emphasizing pedagogical aspects. In this process, EFL experts evaluate the feedback from LLM-as-a-tutor regarding quality and characteristics. On the other hand, EFL learners assess their learning outcomes from interaction with LLM-as-a-tutor. This approach lays the groundwork for developing LLMs-as-a-tutor tailored to the needs of EFL learners, advancing the effectiveness of writing education in this context.
 
   - title: "LLM-Driven Learning Analytics Dashboard for Teachers in EFL Writing Education"
     authors: Jieun Han, Haneul Yoo, Junho Myung, Minsun Kim, Hyunseung Lim, <strong>Yoonsu Kim</strong>, Tak Yeon Lee, Hwajung Hong, Juho Kim, So-Yeon Ahn, Alice Oh
@@ -49,17 +61,23 @@ main:
     acmdl: 
     pdf: 
     code:
-    image: assets/img/emnlp-dashboard-teaser.png
+    image: assets/img/emnlp-dashboard-teaser.webp
+    summary: "An LLM-powered dashboard that helps EFL writing teachers analyze how students interact with ChatGPT: monitoring behavior, flagging non-educational use, and aligning instruction with learning goals."
+    abstract: >-
+      This paper presents the development of a dashboard designed specifically for teachers in English as a Foreign Language (EFL) writing education. Leveraging LLMs, the dashboard facilitates the analysis of student interactions with an essay writing system, which integrates ChatGPT for real-time feedback. The dashboard aids teachers in monitoring student behavior, identifying noneducational interaction with ChatGPT, and aligning instructional strategies with learning objectives. By combining insights from NLP and Human-Computer Interaction (HCI), this study demonstrates how a human-centered approach can enhance the effectiveness of teacher dashboards, particularly in ChatGPT-integrated learning.
 
   - title: "Using Large Language Models to Diagnose Math Problem-Solving Skills at Scale"
-    authors: Hyoungwook Jin*, <Strong>Yoonsu Kim*</strong>, Yeon Su Park, Bekzat Tilekbay, Jinho Son, Juho Kim (* Corresponding authors)
+    authors: Hyoungwook Jin*, <Strong>Yoonsu Kim*</strong>, Yeon Su Park, Bekzat Tilekbay, Jinho Son, Juho Kim (* Equal contribution)
     conference_short: L@S
     conference: <strong>L@S 2024 WiP</strong>
     arxiv: 
     acmdl: https://doi.org/10.1145/3657604.3664697
     pdf: assets/files/l@s2024-wip.pdf
     code:
-    image: assets/img/l@s2024-wip-teaser.png
+    image: assets/img/l@s2024-wip-teaser.webp
+    summary: "We propose PERC, a four-stage problem-solving framework (Parse, Extract, Retrieve, Combine), and an LLM pipeline that generates rubrics and diagnoses each stage of elementary students' math answers. Fine-tuned on collected student data, it showed promise in improving diagnosis accuracy over vanilla GPT-3.5 and GPT-4."
+    abstract: >-
+      Personalized feedback, tailored to students' needs and prior knowledge, is essential for fostering mathematical problem-solving skills. However, personalized feedback is often limited to one-to-one tutoring or small classrooms as it requires instructors' in-depth diagnosis of cognitive processes employed in students' answers. We propose a large language model (LLM) pipeline that diagnoses students' problem-solving skills from their answers at scale in elementary school math word problems. Based on prior literature and an interview with a math education expert, we developed PERC, a framework composed of four problem-solving stages that students can follow: Parse, Extract, Retrieve, and Combine. The framework facilitates diagnosis by externalizing students' step-by-step problem-solving processes and allowing our pipeline to analyze each stage individually. Our LLM pipeline diagnoses each stage by (1) generating rubrics and (2) comparing students' answers with the rubrics. We fine-tuned our LLM pipeline with 71 math problem-rubric pairs and 128 problem-answer-grade triplets collected from elementary school students. We evaluated our pipeline's diagnosis accuracy against vanilla GPT-3.5 and vanilla GPT-4 with automatic and expert evaluations. The results showed the potential of our approach in improving the end-to-end diagnosis accuracy of LLMs, and expert evaluation provided specific aspects that should be improved.
 
   - title: "Beyond Prompts: Learning from Human Communication for Enhanced AI Intent Alignment"
     authors: <strong>Yoonsu Kim</strong>, Kihoon Son, Seoyoung Kim, Juho Kim
@@ -69,7 +87,10 @@ main:
     arxiv: https://arxiv.org/abs/2405.05678
     pdf: assets/files/chi2024-workshop-intent-llm-paper.pdf
     code:
-    image: assets/img/intent-llm-teaser.png
+    image: assets/img/intent-llm-teaser.webp
+    summary: "To help AI produce what users actually intend, we compare how people specify intent to other humans versus to LLMs, and identify human communication strategies that can inform the design of more intent-aligned AI systems."
+    abstract: >-
+      AI intent alignment, ensuring that AI produces outcomes as intended by users, is a critical challenge in human-AI interaction. The emergence of generative AI, including LLMs, has intensified the significance of this problem, as interactions increasingly involve users specifying desired results for AI systems. In order to support better AI intent alignment, we aim to explore human strategies for intent specification in human-human communication. By studying and comparing human-human and human-LLM communication, we identify key strategies that can be applied to the design of AI systems that are more effective at understanding and aligning with user intent. This study aims to advance toward a human-centered AI system by bringing together human communication strategies for the design of AI systems.
 
   - title: "RECIPE: How to Integrate ChatGPT into EFL Writing Education"
     authors: Jieun Han, Haneul Yoo, <strong>Yoonsu Kim</strong>, Junho Myung, Minsun Kim, Hyunseung Lim, Juho Kim, Tak Yeon Lee, Hwajung Hong, So-Yeon Ahn, Alice Oh
@@ -78,14 +99,20 @@ main:
     acmdl: https://dl.acm.org/doi/abs/10.1145/3573051.3596200
     pdf: https://dl.acm.org/doi/pdf/10.1145/3573051.3596200
     code:
-    image: assets/img/RECIPE.png
+    image: assets/img/RECIPE.webp
+    summary: "RECIPE brings ChatGPT into EFL writing courses through a hidden teacher-role prompt and student-initiated reflection. Deployed with 213 students and 7 instructors, it revealed how students use and perceive ChatGPT and surfaced design opportunities for generative AI in EFL education."
+    abstract: >-
+      The integration of generative AI in the field of education is actively being explored. In particular, ChatGPT has garnered significant interest, offering an opportunity to examine its effectiveness in English as a foreign language (EFL) education. To address this need, we present a novel learning platform called RECIPE (Revising an Essay with ChatGPT on an Interactive Platform for EFL learners). Our platform features two types of prompts that facilitate conversations between ChatGPT and students: (1) a hidden prompt for ChatGPT to take an EFL teacher role and (2) an open prompt for students to initiate a dialogue with a self-written summary of what they have learned. We deployed this platform for 213 undergraduate and graduate students enrolled in EFL writing courses and seven instructors. For this study, we collect students' interaction data from RECIPE, including students' perceptions and usage of the platform, and user scenarios are examined with the data. We also conduct a focus group interview with six students and an individual interview with one EFL instructor to explore design opportunities for leveraging generative AI models in the field of EFL education.
   
   - title: "Towards Understanding the Challenges and Remedies in AI Application Development"
     authors: Dae Hyun Kim*, <strong>Yoonsu Kim*</strong>, Hyungyu Shin, Jinho Son, Juho Kim (* Corresponding authors)
     conference_short: KCC
     conference: <strong>KCC 2023</strong>
     pdf: assets/files/prj-smart-ai-planner_KCC.pdf
-    image: assets/img/KCC-teaser.png
+    image: assets/img/KCC-teaser.webp
+    summary: "Many AI projects stall at the planning stage. Surveying 19 organizations, we found AI application planning is hampered by knowledge barriers, AI uncertainty, and difficulty tracking the process, and we distill how they cope into practical planning guidelines."
+    abstract: >-
+      Despite the growing demand for AI application development, many efforts fail to yield successful AI applications due to many difficulties that arise during the collaboration of various stakeholders. In this work, we specifically focus on the planning stage to identify the challenges that arise early on and remedies for the challenges that are utilized in the real world. Through a survey of 19 organizations that have developed AI applications, we find that AI development planning is a stage with an emphasis on AI-related contents and abundant information flow between stakeholders. This leads to challenges in communicating across knowledge barriers, making decisions around AI uncertainties, and keeping track of the overall planning process. Organizations cope with knowledge barriers by either circumventing the barriers, communicating through a mediator, or investing resources to remove the barrier; they navigate the AI uncertainties by investigating relevant AI applications, consulting AI experts, and experimenting with the AI technology; they track the planning process by using structured documentation. Based on the various strategies for coping with the challenges, we propose guidelines on how organizations can apply our findings to their AI application planning processes.
 
   - title: "Demonstrating AHA: Boosting Unmodified AI's Robustness by Proactively Inducing Favorable Human Sensing Conditions"
     authors: Sungjae Cho, Jaewoong Jang, <strong>Yoonsu Kim</strong>, Inseok Hwang
@@ -94,4 +121,7 @@ main:
     acmdl: https://dl.acm.org/doi/10.1145/3594739.3610718
     pdf: https://dl.acm.org/doi/pdf/10.1145/3594739.3610718
     code:
-    image: assets/img/AHA-demo.png
+    image: assets/img/AHA-demo.webp
+    summary: "A live demo of AI-to-Human Actuation: showing how a visual AI's inference quality shifts with a person's conditions, and how proactive actuations can nudge people into conditions that make the AI more robust."
+    abstract: >-
+      Imagine a near-future smart home. Home-embedded visual AI sensors continuously monitor the resident, inferring her activities and internal states that enable higher-level services. Here, as home-embedded sensors passively monitor a free person, good inferences happen inconsistently. The inferences' confidence highly depends on how congruent her momentary conditions are to the conditions favored by the AI models, e.g., front-facing or unobstructed. We envision new strategies of AI-to-Human Actuation (AHA) that boost the sensory AI's robustness by inducing favorable conditions from the person with proactive actuations. To demonstrate our concept, in this demo, we show how the inference quality of the AI model changes relative to the person's conditions and introduce possible actuations, used in our full paper experiments, that could drive more favorable conditions for visual AIs.
