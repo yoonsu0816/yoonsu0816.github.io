@@ -7,6 +7,7 @@
 <meta name="description" content="{{ description | escape }}">
 <meta name="author" content="{{ site.title | escape }}">
 <link rel="canonical" href="{{ canonical_url | escape }}">
+<link rel="alternate" type="text/plain" href="{{ canonical_url }}llms.txt" title="Site summary for AI agents (llms.txt)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title | escape }}">
 <meta property="og:title" content="{{ page_title | escape }}">
@@ -38,15 +39,19 @@
       "@type": "Person",
       "@id": {{ canonical_url | append: '#person' | jsonify }},
       "name": {{ site.title | jsonify }},
+      {% if site.alternate_name %}"alternateName": {{ site.alternate_name | jsonify }},{% endif %}
       "url": {{ canonical_url | jsonify }},
       "image": {{ portrait_url | jsonify }},
+      {% if site.email %}"email": {{ site.email | prepend: 'mailto:' | jsonify }},{% endif %}
       "jobTitle": {{ site.position | jsonify }},
       "affiliation": [
         { "@type": "Organization", "name": "KAIST", "url": "https://www.kaist.ac.kr/" },
         { "@type": "Organization", "name": "KIXLAB (KAIST Interaction Lab)", "url": {{ site.affiliation_link | jsonify }} }
       ],
-      "knowsAbout": ["Human-AI Interaction", "Human-Computer Interaction", "Cognitive collaboration with AI", "AI for education"],
-      "sameAs": [{{ site.google_scholar | jsonify }}, {{ site.github_link | jsonify }}, {{ site.linkedin | jsonify }}, {{ site.twitter | jsonify }}]
+      {% if site.alumni_of %}"alumniOf": [{% for school in site.alumni_of %}{ "@type": "CollegeOrUniversity", "name": {{ school.name | jsonify }}, "url": {{ school.url | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}],{% endif %}
+      "knowsAbout": ["Human-AI Interaction", "Human-Computer Interaction", "Cognitive collaboration with AI", "Intent alignment", "Context-aware AI", "AI for education"],
+      {% assign same_as = "" | split: "" | push: site.google_scholar | push: site.orcid | push: site.dblp | push: site.github_link | push: site.linkedin | push: site.twitter %}
+      "sameAs": {{ same_as | compact | jsonify }}
     },
     {
       "@type": "ItemList",
@@ -73,6 +78,9 @@
             "@id": {{ paper_id | jsonify }},
             "headline": {{ paper.title | jsonify }},
             "url": {{ paper_url | jsonify }},
+            {% if paper.year %}"datePublished": {{ paper.year | append: '' | jsonify }},{% endif %}
+            {% assign venue = paper.conference | strip_html | remove: 'Accepted to ' | strip %}
+            {% if paper.year and venue != '' %}"isPartOf": { "@type": "CreativeWork", "name": {{ venue | jsonify }} },{% endif %}
             {% if paper.abstract %}"abstract": {{ paper.abstract | jsonify }},{% endif %}
             {% if paper.summary %}"description": {{ paper.summary | jsonify }},{% endif %}
             "author": [

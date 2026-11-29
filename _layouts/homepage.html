@@ -72,15 +72,15 @@
         {% include tagline.html %}
 
         {% if site.position %}
-        <position style="font-size:1.10rem;">{{ site.position }}</position>
+        <span class="profile-position">{{ site.position }}</span>
         <br>
         {% endif %}
         {% if site.affiliation %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+        <a class="profile-affiliation" href="{{ site.affiliation_link }}" rel="noopener">{{ site.affiliation }}</a>
         <br>
         {% endif %}
         {% if site.email %}
-        <email>{{ site.email }}</email>
+        <a class="profile-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
         {% endif %}
 
         <br>

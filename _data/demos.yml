@@ -4,6 +4,7 @@ main:
     authors: Hyeon-Woo Nam, <strong>Yoonsu Kim</strong>, Kihoon Son, Juho Kim, Tae-Hyun Oh
     conference_short: ICML
     conference: <strong>ICML 2026 Workshop on AI4GOOD</strong>
+    year: 2026
     arxiv: 
     acmdl: 
     pdf: assets/files/icml_nemo.pdf
@@ -17,6 +18,7 @@ main:
     authors: <strong>Yoonsu Kim</strong>, Hayeon Doh, Eunhye Kim, Jinho Son, Juho Kim
     conference_short: AIED
     conference: <strong>AIED 2026 Interactive Events Track</strong>
+    year: 2026
     arxiv: 
     acmdl: 
     pdf: assets/files/AIED_stepwise.pdf
@@ -30,7 +32,8 @@ main:
   - title: "Applying the Gricean Maxims to a Human-LLM Interaction Cycle: Design Insights from a Participatory Approach"
     authors: <strong>Yoonsu Kim</strong>, Brandon Chin, Kihoon Son, Seoyoung Kim, Juho Kim
     conference_short: CHI
-    conference: <strong>CHI 25 LBW</strong>
+    conference: <strong>CHI 2025 LBW</strong>
+    year: 2025
     arxiv: https://arxiv.org/abs/2503.00858
     acmdl: https://dl.acm.org/doi/full/10.1145/3706599.3719759
     pdf: 
@@ -44,6 +47,7 @@ main:
     authors: Jieun Han, Haneul Yoo, Junho Myung, Minsun Kim, Hyunseung Lim, <strong>Yoonsu Kim</strong>, Tak Yeon Lee, Hwajung Hong, Juho Kim, So-Yeon Ahn, Alice Oh
     conference_short: EMNLP
     conference: <strong>EMNLP 2024 Workshop on CustomNLP4U</strong>
+    year: 2024
     arxiv: https://arxiv.org/abs/2310.05191
     acmdl: 
     pdf: 
@@ -57,6 +61,7 @@ main:
     authors: Jieun Han, Haneul Yoo, Junho Myung, Minsun Kim, Hyunseung Lim, <strong>Yoonsu Kim</strong>, Tak Yeon Lee, Hwajung Hong, Juho Kim, So-Yeon Ahn, Alice Oh
     conference_short: EMNLP
     conference: <strong>EMNLP 2024 Workshop on CustomNLP4U</strong>
+    year: 2024
     arxiv: https://arxiv.org/abs/2410.15025
     acmdl: 
     pdf: 
@@ -70,6 +75,7 @@ main:
     authors: Hyoungwook Jin*, <Strong>Yoonsu Kim*</strong>, Yeon Su Park, Bekzat Tilekbay, Jinho Son, Juho Kim (* Equal contribution)
     conference_short: L@S
     conference: <strong>L@S 2024 WiP</strong>
+    year: 2024
     arxiv: 
     acmdl: https://doi.org/10.1145/3657604.3664697
     pdf: assets/files/l@s2024-wip.pdf
@@ -83,6 +89,7 @@ main:
     authors: <strong>Yoonsu Kim</strong>, Kihoon Son, Seoyoung Kim, Juho Kim
     conference_short: CHI
     conference: "<strong>CHI 2024 Workshop on Getting Back Together: HCI and Human Factors Joining Forces to Meet the AI Interaction Challenge</strong>"
+    year: 2024
     acmdl: 
     arxiv: https://arxiv.org/abs/2405.05678
     pdf: assets/files/chi2024-workshop-intent-llm-paper.pdf
@@ -96,6 +103,7 @@ main:
     authors: Jieun Han, Haneul Yoo, <strong>Yoonsu Kim</strong>, Junho Myung, Minsun Kim, Hyunseung Lim, Juho Kim, Tak Yeon Lee, Hwajung Hong, So-Yeon Ahn, Alice Oh
     conference_short: L@S
     conference: <strong>L@S 2023 WiP</strong>
+    year: 2023
     acmdl: https://dl.acm.org/doi/abs/10.1145/3573051.3596200
     pdf: https://dl.acm.org/doi/pdf/10.1145/3573051.3596200
     code:
@@ -108,6 +116,7 @@ main:
     authors: Dae Hyun Kim*, <strong>Yoonsu Kim*</strong>, Hyungyu Shin, Jinho Son, Juho Kim (* Corresponding authors)
     conference_short: KCC
     conference: <strong>KCC 2023</strong>
+    year: 2023
     pdf: assets/files/prj-smart-ai-planner_KCC.pdf
     image: assets/img/KCC-teaser.webp
     summary: "Many AI projects stall at the planning stage. Surveying 19 organizations, we found AI application planning is hampered by knowledge barriers, AI uncertainty, and difficulty tracking the process, and we distill how they cope into practical planning guidelines."
@@ -117,7 +126,8 @@ main:
   - title: "Demonstrating AHA: Boosting Unmodified AI's Robustness by Proactively Inducing Favorable Human Sensing Conditions"
     authors: Sungjae Cho, Jaewoong Jang, <strong>Yoonsu Kim</strong>, Inseok Hwang
     conference_short: UbiComp/ISWC
-    conference: <strong>UbiComp/ISWC '23 Adjunct</strong>
+    conference: <strong>UbiComp/ISWC 2023 Adjunct</strong>
+    year: 2023
     acmdl: https://dl.acm.org/doi/10.1145/3594739.3610718
     pdf: https://dl.acm.org/doi/pdf/10.1145/3594739.3610718
     code:

@@ -1,0 +1,38 @@
+---
+layout: null
+permalink: /llms.txt
+---
+{%- assign base = site.canonical -%}
+# {{ site.title }}{% if site.alternate_name %} ({{ site.alternate_name }}){% endif %}
+
+> {{ site.description }}
+
+{{ site.title }} is a {{ site.position }} in the School of Computing at KAIST, advised by Prof. Juho Kim at KIXLAB (KAIST Interaction Lab), and holds a Master's degree from the KAIST Graduate School of AI.
+
+Research area: Human-AI Interaction (HAI). Focus: designing cognitive collaboration with AI along three aspects (intent alignment, context sharing, and deliberate delegation for human agency), AI for education and learning at scale (diagnosing students' problem-solving and cognitive skills with LLMs), and making AI behavior legible to people (natural-language explanations of vision model errors).
+
+## Profiles
+
+- [Website]({{ base }}): Homepage with news and publications
+- [CV]({{ base }}{{ site.cv_link }}): Curriculum vitae (PDF)
+- [Google Scholar]({{ site.google_scholar }})
+- [ORCID]({{ site.orcid }})
+- [DBLP]({{ site.dblp }})
+- [GitHub]({{ site.github_link }})
+- [LinkedIn]({{ site.linkedin }})
+- [X (Twitter)]({{ site.twitter }})
+- Email: {{ site.email }}
+
+{% assign groups = "Preprints|Conference and Journal Papers|Posters, Demos, and Workshop Papers" | split: "|" -%}
+{%- assign group_data = "" | split: "" | push: site.data.preprints.main | push: site.data.publications.main | push: site.data.demos.main -%}
+{%- for heading in groups -%}
+{%- assign items = group_data[forloop.index0] %}
+## {{ heading }}
+
+{% for paper in items -%}
+{%- assign link = paper.acmdl | default: paper.arxiv | default: paper.page | default: paper.pdf -%}
+{%- if link and link != "" -%}{%- unless link contains '://' -%}{%- assign link = base | append: link -%}{%- endunless -%}{%- endif -%}
+{%- assign venue = paper.conference | strip_html | strip -%}
+- {% if link and link != "" %}[{{ paper.title }}]({{ link }}){% else %}{{ paper.title }}{% endif %} ({{ venue }}). {{ paper.authors | strip_html | strip }}.{% if paper.summary %} {{ paper.summary | strip }}{% endif %}
+{% endfor -%}
+{%- endfor %}

@@ -120,3 +120,11 @@ html[data-theme="dark"] section { border-color: var(--nav-line); }
 
 @media (prefers-reduced-motion: reduce) { .site-menu a::after { transition: none; } }
 @media print { .site-nav { display: none; } }
+
+/* Sidebar profile lines (replace the theme's non-standard <position>, <autocolor>, <email> tags) */
+.profile-position { font-size: 1.1rem; }
+a.profile-affiliation, a.profile-email { color: #595959; }
+a.profile-email { font-size: 13px; }
+a.profile-affiliation:hover, a.profile-email:hover { color: var(--nav-accent); }
+html[data-theme="dark"] a.profile-affiliation, html[data-theme="dark"] a.profile-email { color: #dadbdf; }
+html[data-theme="dark"] a.profile-affiliation:hover, html[data-theme="dark"] a.profile-email:hover { color: var(--nav-accent); }

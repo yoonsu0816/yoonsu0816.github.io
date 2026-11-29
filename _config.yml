@@ -15,14 +15,14 @@ canonical: https://yoonsu0816.github.io/
 lang: en-US
 affiliation_link: https://www.kixlab.org/
 
-# Tagline shown above "About Me"; the last words rotate through the list below.
+# Tagline shown under the name in the sidebar; the last words rotate through the list below.
 tagline_prefix: "Designing AI that"
 tagline_keywords:
   - understands your intent
   - shares your context
   - keeps you in control
   - helps students learn
-  - explains its own mistakes
+  - explains why models fail
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
@@ -31,6 +31,14 @@ cv_link: assets/files/Yoonsu-Kim-CV.pdf
 github_link: https://github.com/yoonsu0816
 linkedin: https://www.linkedin.com/in/yoonsu-kim-a02423162/
 twitter: https://twitter.com/yoons__u
+orcid: https://orcid.org/0000-0002-9782-086X
+dblp: https://dblp.org/pid/347/9289.html
+
+# Identity details for search engines and AI agents (structured data and /llms.txt)
+alternate_name: "김윤수"
+alumni_of:
+  - name: "KAIST Graduate School of AI (M.S.)"
+    url: https://gsai.kaist.ac.kr/
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 

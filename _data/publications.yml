@@ -4,6 +4,7 @@ main:
     authors: <strong>Yoonsu Kim</strong>, Hyoungwook Jin, Hayeon Doh, Eunhye Kim, Dongyun Jung, Seungju Kim, Kiyoon Choi, Jinho Son, Juho Kim
     conference_short: LAK
     conference: Accepted to <strong>LAK 2027</strong>
+    year: 2027
     pdf: https://arxiv.org/pdf/2504.00843.pdf
     arxiv: https://arxiv.org/abs/2504.00843
     code:
@@ -17,6 +18,7 @@ main:
     authors: Hyeon-Woo Nam, <strong>Yoonsu Kim</strong>, Kihoon Son, Juho Kim, Tae-Hyun Oh
     conference_short: TMLR
     conference: Accepted to <strong>TMLR</strong>
+    year: 2026
     pdf: https://openreview.net/forum?id=TVO84EFoTu
     arxiv: 
     video: 
@@ -32,6 +34,7 @@ main:
     authors: <strong>Yoonsu Kim</strong>, Chanbin Park, Kihoon Son, Saelyne Yang, Juho Kim
     conference_short: UIST
     conference: Accepted to <strong>UIST 2026</strong>
+    year: 2026
     pdf: 
     arxiv: https://arxiv.org/abs/2604.11067
     video: https://youtu.be/kCr6p0xBWFc
@@ -47,6 +50,7 @@ main:
     authors: <strong>Yoonsu Kim</strong>, Kihoon Son, Seoyoung Kim, Brandon Chin, Juho Kim
     conference_short: DIS
     conference: <strong>DIS 2026</strong>
+    year: 2026
     acmdl: https://doi.org/10.1145/3800645.3812999
     pdf: https://arxiv.org/pdf/2507.22134.pdf
     page: https://intentflow.kixlab.org/
@@ -63,6 +67,7 @@ main:
     authors: <strong>Yoonsu Kim</strong>, Jueon Lee, Seoyoung Kim, Jaehyuk Park, Juho Kim
     conference_short: IUI
     conference: <strong>IUI 2024</strong>
+    year: 2024
     acmdl: https://dl.acm.org/doi/abs/10.1145/3640543.3645148
     pdf: https://arxiv.org/pdf/2311.07434.pdf
     arxiv: https://arxiv.org/abs/2311.07434
@@ -80,6 +85,7 @@ main:
     # <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
     conference_short: IMWUT
     conference: <strong>IMWUT 2023</strong>
+    year: 2023
     acmdl: https://dl.acm.org/doi/10.1145/3580812
     pdf: https://dl.acm.org/doi/pdf/10.1145/3580812
     video: https://www.youtube.com/watch?v=yUSUkovPLjg&feature=youtu.be
